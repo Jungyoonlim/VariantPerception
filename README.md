@@ -6,7 +6,7 @@ My name is Jungyoon Joanne Lim. I will join Axiom Math as a Member of Technical 
 
 ## Why I am doing this
 
-I've always loved investing, and I think of this as philosophy with feedback. An argument can sound right for years without being tested. A prediction with a date gets graded.
+I've always loved forecasting / investing, and I think of this as philosophy with feedback. An argument can sound right for years without being tested. A prediction with a date gets graded.
 
 The name comes from investing. A variant perception is a view that differs from consensus and that you can explain.
 
