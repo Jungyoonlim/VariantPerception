@@ -20,4 +20,4 @@ The name comes from investing. A variant perception is a view that differs from 
 
 ## Disclaimer
 
-None of this is investment advice. I may hold positions related to what I write about.
+None of this is investment advice. I may or may not hold positions related to what I write about.
