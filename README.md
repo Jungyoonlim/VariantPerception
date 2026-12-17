@@ -10,9 +10,23 @@ I've always loved forecasting / investing, and I think of this as philosophy wit
 
 The name comes from investing. A variant perception is a view that differs from consensus and that you can explain.
 
+## Notes
+
+| No. | Title | Date | Main call | Resolves | Status |
+|---|---|---|---|---|---|
+| 1 | [What the Buyer Can Pay](notes/01-what-the-buyer-can-pay/) | Dec 2026 | Enterprise spend in Sept 2027 | Nov 2027 | Open |
+
+Each note has its own folder under `notes/`:
+
+- `note.md` is the full note and `short.md` the one-page version.
+- `calls.md` lists the dated probabilities. Outcomes are recorded there.
+- `verification.md` holds the sources and checks.
+- `updates/` holds dated entries written after the freeze.
+- `data/` holds run files and CSVs.
+
 ## Rules
 
-- The original file is never edited.
+- The original file is never edited. New thinking goes in the note's `updates/` folder, named by date.
 - Numbers are permanent. Later updates refer to a projection by its number.
 - A projection needs a measure and a date before it counts.
 - When one resolves, I mark it right, wrong or unclear, with the evidence.
