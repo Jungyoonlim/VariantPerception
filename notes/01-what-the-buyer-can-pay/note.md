@@ -257,4 +257,4 @@ The model was developed in conversation with an AI model (Claude), which drafted
 
 ## Disclosures
 
-This note is for information only and is not investment advice or a recommendation to buy or sell any security. It uses public sources only. The views are my own and not those of my past, present or future employer. I work at an artificial intelligence company. The note was drafted with an AI model made by one of the companies it discusses (see "How this note was made"). Forecasts here are conditional on stated assumptions and will be wrong in ways the note tries to list.
+This note is for information only and is not investment advice or a recommendation to buy or sell any security. It uses public sources only. The views are my own and not those of my past, present or future employer. I have accepted a position at an artificial intelligence company. The note was drafted with an AI model made by one of the companies it discusses (see "How this note was made"). Forecasts here are conditional on stated assumptions and will be wrong in ways the note tries to list.
