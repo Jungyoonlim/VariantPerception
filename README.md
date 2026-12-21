@@ -1,8 +1,8 @@
 # Variant Perception
 
-A variant perception is a view that differs from the consensus and that you can explain. This is where I write mine down, mostly about AI, work and markets, and come back later to see how I did.
+I've always loved forecasting and investing, and I think of this as philosophy with feedback. An argument can sound right for years without being tested. A prediction with a date gets graded.
 
-I think of it as philosophy with feedback. An argument can sound right for years without being tested. A claim with a date gets graded.
+The name comes from investing. A variant perception is a view that differs from consensus and that you can explain.
 
 ## Notes
 
@@ -34,7 +34,7 @@ All three are from Note 1.
 
 ## Who I am
 
-I'm Jungyoon Joanne Lim. I studied applied math and philosophy, and I build software. I will join Axiom Math as a Member of Technical Staff (as of December 2026). I also write at [limjungyoon.com/blog](https://limjungyoon.com/blog).
+I'm Jungyoon Joanne Lim. I studied applied math and philosophy, and I've worked on AI for mathematics since 2025. I will join Axiom Math as a Member of Technical Staff (as of December 2026). I also write at [limjungyoon.com/blog](https://limjungyoon.com/blog).
 
 ## Small print
 
