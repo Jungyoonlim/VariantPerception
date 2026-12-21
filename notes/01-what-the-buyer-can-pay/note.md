@@ -236,7 +236,7 @@ A faster frontier alone does little at the ceilings in this note, because the wo
 - Consumer revenue is not modelled.
 - If labs sell finished work and not tokens, their revenue would not show cleanly in the survey figure that P2 uses.
 - Swarms, a lag for hard-to-check work, frontier-speed shocks and the feedback from cash to capability were explored under an older calibration and are not in this note.
-- Sources and number checks are recorded in `verification.md`, in this folder. Nobody other than the author and the AI model that wrote the code has re-derived the results.
+- Sources are listed under "Data" below. Nobody other than the author and the AI model that wrote the code has re-derived the results.
 
 ## How this note was made
 
