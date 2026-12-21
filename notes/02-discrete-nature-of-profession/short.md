@@ -1,0 +1,8 @@
+# The Discrete Nature of a Profession
+
+Jungyoon Lim. Variant Perception, Note 2.
+December 2026.
+
+Tasks are how we describe a job, but the fundamental unit people use to describe a job does not match the reality of what goes into a profession. A job is instead a stateful, multi-dimensional control problem, not a scalar bundle of independent tasks. The tasks look discrete because a job description reads like a list that can be checked off once you have mastered certain topics. Say you are working as a research engineer at a lab. You have to know how to write Python (check), know ML fundamentals (grinding regression techniques, check), and have a grasp of PyTorch and JAX (check). On the job, you do what looks like a discrete line of work that goes sequentially, but you are working on a codebase based on all the context in a given matter. So when most people model how artificial intelligence can automate professions, they imagine that a task cuts work by steps: first do this, then that. However, a profession cuts it by what is hidden. Everything inside shares one state, and the outside only sees the note. These are two very different abstractions over the same work, and the majority has picked the first one to see how large language models will disrupt the future of work.
+
+A profession is a module, and a doctor's prescription is its interface. The pharmacist doesn't need to know how the doctor got there. And *c* is how much the abstraction leaks. At a shift change, the interface sits in the middle of someone's private state, so it breaks.
