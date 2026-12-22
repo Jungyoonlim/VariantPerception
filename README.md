@@ -6,6 +6,10 @@ The name comes from investing. A variant perception is a view that differs from 
 
 ## Notes
 
+### 3. [Meno](notes/03-meno/short.md)
+
+In progress, December 2026. Source notes on Plato's *Meno*: recollection, and the difference between true belief and knowledge. There is no argument here yet.
+
 ### 2. [The Discrete Nature of a Profession](notes/02-discrete-nature-of-profession/short.md)
 
 Essay, December 2026. A job is not a list of tasks. I expect AI to take little of it for a while, and then a large piece at once.
